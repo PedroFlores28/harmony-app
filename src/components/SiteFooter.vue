@@ -149,7 +149,7 @@ export default {
 .site-footer {
   width: 100%;
   margin-top: 40px;
-  background: #510d34; /* mismo color sólido que el menú lateral */
+  background: #000;
   color: #fff;
   box-sizing: border-box;
 }

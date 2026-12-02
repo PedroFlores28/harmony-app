@@ -149,7 +149,7 @@ export default {
 .site-footer {
   width: 100%;
   margin-top: 40px;
-  background: #000;
+  background: #171d24;
   color: #fff;
   box-sizing: border-box;
 }
